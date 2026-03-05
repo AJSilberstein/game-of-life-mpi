@@ -1,0 +1,18 @@
+# Compiled objects and modules
+*.o
+*.mod
+*.smod
+
+# Compiled binaries (no extension on Linux/macOS)
+gol_2d
+gol_col
+gol_row
+GOL_MPI
+a.out
+
+# SLURM output files
+*.out
+*.err
+
+# macOS metadata
+.DS_Store
